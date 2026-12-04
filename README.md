@@ -2,11 +2,8 @@
 
 <img width="100%" alt="Ismatbek Taylonov — Full-Stack Developer" src="https://capsule-render.vercel.app/api?type=waving&height=235&color=0:0C2340,55:0F6B8F,100:38BDF8&text=Ismatbek%20Taylonov&fontColor=FFFFFF&fontSize=54&fontAlignY=36&desc=Full-Stack%20Developer%20%20%2F%20%20Computer%20Engineering%20Student&descSize=18&descAlignY=56&animation=fadeIn" />
 
-<img alt="I build personal libraries, online stores, and the APIs behind them" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1100&color=1599C4&center=true&vCenter=true&width=680&lines=My+first+users%3F+Me+and+my+700+books.;Now+I+build+storefronts+with+React.;And+the+APIs+behind+them+with+Node.js." />
-
 <p>
   <a href="https://github.com/ismatbektaylonov-boop?tab=repositories"><img alt="Explore my repositories" src="https://img.shields.io/badge/Repositories-0C2340?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://test-j8k1.onrender.com"><img alt="Visit my personal library" src="https://img.shields.io/badge/Visit_My_Library-0F6B8F?style=for-the-badge&logo=bookstack&logoColor=white" /></a>
 </p>
 
 <sub>🇺🇿 Uzbekistan &nbsp; · &nbsp; 📍 Yeosu, South Korea &nbsp; · &nbsp; 🎓 Chonnam National University</sub>
@@ -15,21 +12,9 @@
 
 <br>
 
-## 👋 A little about me
-
 <img align="right" width="230" alt="Animated illustration of a developer at work" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
 
-I’m **Ismatbek**, a computer engineering student who reads almost as much as he codes. With around **700 books** at home, I had a good reason to learn full-stack development. I wanted to browse my own shelves from a screen.
-
 <br clear="right" />
-
-## ✦ Featured projects
-
-| Project | What I’m building |
-| :--- | :--- |
-| **📚 Personal Library** | My bookshelf on the web. I can search for a title, recognize it by its cover, and add new books as my collection grows. Built with **TypeScript, Express, EJS, MongoDB, and Cloudinary**. [Visit the library ↗](https://test-j8k1.onrender.com) · [View source ↗](https://github.com/ismatbektaylonov-boop/test) |
-| **🛍️ KVN Store** | A fashion store with a **React** storefront and a separate admin panel. I’m connecting both to the same **Express API** so the products a shop owner manages are the ones customers can browse and buy. |
-| **🌷 KvnFlora** | A flower shop I’m planning around one feature I’d love to use myself. Pick individual flowers, build a bouquet, and let the florist see the exact arrangement you ordered. |
 
 ## 🧰 My tech stack
 
